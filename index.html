@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Contato / Suporte</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main>
+        <h1>Contato / Suporte</h1>
+
+        <form id="form" novalidate>
+
+            <p>
+                <label for="nome">Nome:</label>
+                <input id="nome" type="text">
+            </p>
+
+            <p>
+                <label for="email">E-mail:</label>
+                <input id="email" type="email">
+            </p>
+
+            <p>
+                <label for="assunto">Assunto:</label>
+                <select id="assunto">
+                    <option value="">Selecione</option>
+                    <option value="duvida">Dúvida</option>
+                    <option value="reclamacao">Reclamação</option>
+                    <option value="sugestao">Sugestão</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </p>
+
+            <div id="campoOutro" style="display: none;">
+                <label for="outro">Qual?</label>
+                <input id="outro" type="text">
+            </div>
+
+            <p>
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem"></textarea>
+            </p>
+
+            <p>
+                <label for="telefone">Telefone:</label>
+                <input id="telefone" type="tel" placeholder="(99) 99999-9999">
+            </p>
+
+            <p>
+                <label for="autorizo">Autorizo contato:</label>
+                <input id="autorizo" type="checkbox">
+            </p>
+
+            <p id="erro"></p>
+            <p id="sucesso"></p>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+    </main>
+
+</body>
+</html>

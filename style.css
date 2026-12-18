@@ -1,0 +1,52 @@
+body {
+    font-family: Arial;
+    background-color: #eeeeee;
+}
+
+main {
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.erro {
+    border: 2px solid red;
+}
+
+#erro {
+    color: red;
+}
+
+#sucesso {
+    color: green;
+}
